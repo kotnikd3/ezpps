@@ -1,5 +1,25 @@
 [
     {
+        "name": "Barbara Drole",
+        "title": "Psihoanalitična psihoterapija",
+        "website": "https://www.czp.si/",
+        "locations": [
+            {
+                "city": "Ljubljana",
+                "address": null,
+                "latitude": null,
+                "longitude": null,
+                "approx": true,
+                "show_on_map": false
+            }
+        ],
+        "email": "barbaradrole@czp.si",
+        "phone": "069 813 228",
+        "works_online": false,
+        "id": "barbara-drole",
+        "image_name": null
+    },
+    {
         "name": "Marta Jenko",
         "title": "Psihoanalitična psihoterapija (psihoterapevtka, učna terapevtka, supervizorka pod metasupervizijo)",
         "website": "https://www.psihoterapije.net/",
