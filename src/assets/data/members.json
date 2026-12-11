@@ -1,5 +1,25 @@
 [
     {
+        "name": "Eva Kokol",
+        "title": "Psihoanalitična psihoterapija",
+        "website": "https://psihoterapija-ptuj.si/",
+        "locations": [
+            {
+                "city": "Ptuj",
+                "address": null,
+                "latitude": null,
+                "longitude": null,
+                "approx": true,
+                "show_on_map": false
+            }
+        ],
+        "email": "eva.kokol@psihoterapija-ptuj.si",
+        "phone": "040 468 829",
+        "works_online": false,
+        "id": "eva-kokol",
+        "image_name": "eva-kokol.webp"
+    },
+    {
         "name": "Barbara Drole",
         "title": "Psihoanalitična psihoterapija",
         "website": "https://www.czp.si/",
